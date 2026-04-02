@@ -1,5 +1,15 @@
 import React, { useLayoutEffect, useRef } from "react";
 import { foodMenuHr, overImageShows } from "../../helper/main";
+// import FoodMenuItem from "./components/FoodMenu/FoodMenuItem";
+
+function App() {
+  return (
+    <div>
+      <h1>Welcome to Coffee Shop</h1>
+      <FoodMenuItem styleTwo={true} />
+    </div>
+  );
+}
 
 export default function FoodMenuItem({ data }) {
   const menuListSection = useRef(null);
@@ -15,7 +25,7 @@ export default function FoodMenuItem({ data }) {
   }, []);
   return (
     <div className="ak-menu-list-section-1" ref={menuListSection}>
-      <img src={image} alt="..." />
+      <img className="food-item-hover" src={image} alt="..." />
       <div className="food-menu style-1">
         <div className="food-menu-section-1">
           <div className="food-menu-title">
@@ -40,4 +50,4 @@ export default function FoodMenuItem({ data }) {
       </div>
     </div>
   );
-}
+  }
